@@ -104,7 +104,8 @@ Resumen: N OK · N Hallazgos (C crít., A altas, M medias, B bajas, I info) · N
 - <lo que no se pudo verificar y por qué>
 ```
 
-La tabla lleva todos los puntos del núcleo, también los OK y los N/A, así se ve qué se revisó.
+La tabla lleva los 61 puntos del núcleo, también los OK y los N/A, así se ve qué se revisó.
+La columna Estado solo admite OK, Hallazgo o N/A: lo informativo va como Hallazgo con severidad Info.
 Los IDs OWASP de cada punto están en el checklist; no hace falta repetirlos en la tabla.
 
 ## Archivos de referencia
